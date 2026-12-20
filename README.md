@@ -40,6 +40,10 @@ On the Standalone page (needs app 0.3.10 or later):
 - **Performance**: Saver, Normal (recommended, set for this computer's memory), Best performance, or Custom (database connections and cache size). A change applies when the server restarts.
 - **When not in use**: the server stops after every Standalone window has been closed for 10 minutes, 30 minutes or 1 hour (10 minutes by default), or you can choose to keep it running. It starts again in a few seconds when you open it. It keeps running while an API token exists for other AI tools, since they can't start it.
 
+### Changing features yourself
+
+With app 0.3.16 or later, **Install so features can be changed** on the Standalone page runs Standalone from its own source instead of this package, so you can change how the tracker works with no development setup. The app gets the [Issue Tracker source](https://github.com/TypoStudio/issue-tracker) onto a work branch of its own (or uses a copy you already have), installs Node, yarn and git, builds it and runs it with your existing data. It adds an **IST** project: write the change you want as an issue and move it to **Agent working**, and a coding agent on your computer makes the change in that copy. Your data is backed up before each job and before every switch or update. **Update the source** brings in the official changes and can be undone, and **Go back to the package** returns to the release.
+
 ## Connecting AI tools
 
 The desktop app's agents use Standalone directly. Other tools that speak MCP, such as Claude Code, can connect to the local server with an API token you create on your profile page. They can only connect while the server is running. This is local traffic; what such a tool sends on to its own AI service is covered under the internet section below.
@@ -134,6 +138,10 @@ Simple Issue Tracker 0.3.7 이상이 필요합니다.
 
 - **성능**: 절약, 보통(권장, 이 컴퓨터의 메모리에 맞춰 자동), 최고 성능, 직접 조절(데이터베이스 연결 수와 캐시 크기). 바꾼 설정은 서버를 다시 시작하면 적용됩니다.
 - **사용하지 않을 때**: 단독버전 창을 모두 닫고 10분, 30분 또는 1시간이 지나면 서버가 꺼집니다(기본 10분). 항상 켜 두도록 고를 수도 있습니다. 다시 열면 몇 초 안에 켜집니다. 다른 AI 도구용 API 토큰이 있으면 그 도구가 서버를 켤 수 없으므로 계속 켜 둡니다.
+
+### 직접 기능 고치기
+
+앱 0.3.16 이상에서는 단독버전 화면의 **기능 수정 가능하게 설치**로 이 패키지 대신 단독버전을 소스에서 실행할 수 있어, 개발 환경 없이도 이슈트래커가 동작하는 방식을 고칠 수 있습니다. 앱이 [이슈트래커 소스](https://github.com/TypoStudio/issue-tracker)를 전용 작업 브랜치로 받아 오거나(이미 있는 사본을 써도 됩니다) Node·yarn·git 을 설치해 빌드하고, 지금 쓰던 데이터로 실행합니다. **IST** 프로젝트가 추가되는데, 바꾸고 싶은 내용을 이슈로 적어 **에이전트 작업** 상태로 옮기면 이 컴퓨터의 코딩 에이전트가 그 사본에서 고칩니다. 작업마다, 그리고 전환·업데이트할 때마다 데이터를 먼저 백업합니다. **소스 업데이트**로 공식 변경을 받아 오고 되돌릴 수도 있으며, **패키지로 돌아가기**로 릴리스로 돌아갑니다.
 
 ## AI 도구 연결
 
