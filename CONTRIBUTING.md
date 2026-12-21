@@ -58,4 +58,4 @@ vulnerability* (private security advisory) on
 ## License
 
 By contributing, you agree that your contributions will be licensed under the
-[Functional Source License, Version 1.1, ALv2 Future License](./LICENSE) (FSL-1.1-ALv2).
+[GNU Affero General Public License, version 3](./LICENSE) (AGPL-3.0-only).
