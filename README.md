@@ -6,7 +6,7 @@
 
 An add-on for Simple Issue Tracker, for using it on your own with no server, sign-up or login screen.
 
-Intro page: [sitk.app](https://sitk.app)
+Intro page: [sitk.app](https://sitk.app) · Live demo: [demo.sitk.app/_/GUIDE](https://demo.sitk.app/_/GUIDE) (read-only, no sign-in)
 
 ## What you get
 
@@ -105,7 +105,7 @@ Node.js, PostgreSQL (embedded-postgres) and npm packages ship with this add-on u
 
 Simple Issue Tracker의 추가기능입니다. 서버를 따로 두지 않고, 가입이나 로그인 화면 없이 혼자 씁니다.
 
-소개 페이지: [sitk.app](https://sitk.app/ko/)
+소개 페이지: [sitk.app](https://sitk.app/ko/) · 라이브 데모: [demo.sitk.app/_/GUIDE](https://demo.sitk.app/_/GUIDE) (읽기 전용, 로그인 없이)
 
 ## 들어 있는 것
 
